@@ -1,0 +1,14 @@
+{
+  "name": "oswal-api",
+  "version": "1.0.0",
+  "description": "API for Oswal Lumbers Log System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.1",
+    "cors": "^2.8.5"
+  }
+}
